@@ -1,0 +1,1 @@
+Pour ma part je choisirai la version modiée car je trouve elle est plus evolutive , certe le code est plus long mais elle me permet de mieux organiser la position de mes composant et de mieux lire le code
